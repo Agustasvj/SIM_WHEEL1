@@ -20,14 +20,17 @@
 
 ## 📸 Screenshots
 
+Screenshots are stored in `docs/` and render directly on GitHub. Click either
+image to open it at full size.
+
 <table>
   <tr>
     <td align="center"><strong>PC Dashboard</strong></td>
-    <td align="center"><strong>Mobile Controller</strong></td>
+    <td align="center"><strong>Mobile Controller (Browser)</strong></td>
   </tr>
   <tr>
-    <td><img src="docs/dashboard.jpg" alt="PC Dashboard" width="500"/></td>
-    <td><img src="docs/mobile.jpg" alt="Mobile Controller" width="240"/></td>
+    <td><a href="docs/dashboard.jpg"><img src="docs/dashboard.jpg" alt="VForce PC dashboard" width="500"/></a></td>
+    <td><a href="docs/mobile.jpg"><img src="docs/mobile.jpg" alt="VForce mobile controller in a browser" width="240"/></a></td>
   </tr>
 </table>
 
